@@ -1,5 +1,5 @@
 name = "cloudflare-vless-trojan"
-main = "Vless_workers_pages/_worker明.js"
+main = "Vless_workers_pages/_worker.js"
 compatibility_date = "2025-11-04"
 compatibility_flags = ["nodejs_compat"]
 keep_vars = true
