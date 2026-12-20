@@ -3,6 +3,7 @@ main = "Vless_workers_pages/_worker.js"
 compatibility_date = "2025-11-04"
 compatibility_flags = ["nodejs_compat"]
 keep_vars = true
+no_bundle = true
 
 [observability]
 enabled = true
